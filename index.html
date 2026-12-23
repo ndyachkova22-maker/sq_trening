@@ -1,0 +1,99 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Окружности · ОГЭ 16</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142e40;background:#f3f6f7;font:16px/1.5 system-ui,sans-serif}main{max-width:970px;margin:auto;padding:28px 20px}header{background:#123047;color:white;border-radius:22px;padding:24px 32px;position:relative;overflow:hidden}header svg{position:absolute;right:2%;top:-30px;width:255px}h1{font-size:clamp(29px,5vw,43px);margin:2px 0;letter-spacing:-1px}small,.tag{font-weight:700;letter-spacing:1.6px;font-size:12px;color:#91e2d4}button,input,.load{font:inherit;border:1px solid #ccd9dd;background:white;color:inherit;padding:10px 16px;border-radius:12px;font-weight:600;cursor:pointer}button:hover,.load:hover{border-color:#098375;background:#e6f7f4;color:#123047}button:disabled{opacity:.42;cursor:default}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #eca251}nav,.row,footer,.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}nav{margin:18px 0}nav button{flex:1}.active,.primary{background:#067569;color:white;border-color:#067569}.primary:hover,.active:hover{background:#05584f;color:white}section,dialog{background:white;border:1px solid #dae3e7;padding:26px 30px;border-radius:20px;box-shadow:0 6px 24px #203d5307}dialog{color:inherit;width:min(440px,93%)}dialog::backdrop{background:#10273988}.row,footer{justify-content:space-between}.nums{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;margin:14px 0 0}.nums button{padding:9px 0;position:relative}.done{background:#d9f4eb;color:#09675b;border-color:#b3e4d7}.done:after,.draft:after{content:"";position:absolute;right:5px;top:5px;width:6px;height:6px;border-radius:50%;background:#148574}.draft:after{background:#e69834}.nums [aria-current=true]{outline:2px solid #173b51;outline-offset:1px}article{display:grid;grid-template-columns:1fr 32%;gap:24px;align-items:center;margin:24px 0}.tag{color:#077267}h2{font-size:21px;line-height:1.48;font-weight:550;margin:12px 0 21px}figure{margin:0;background-color:#f0f7f7;background-image:radial-gradient(#cbdedc 1px,transparent 1px);background-size:16px 16px;border-radius:18px;text-align:center;padding:10px}figure svg{width:100%;max-height:236px;vertical-align:middle}input{width:145px;cursor:text;font-weight:500;min-width:0}form{display:flex;gap:8px;flex-wrap:wrap}#msg{min-height:26px;color:#067569;font-weight:600;margin-top:8px}.bad{color:#ac431b!important}footer{border-top:1px solid #dfe7ea;padding-top:18px}.link{background:none;border:none;color:#146865;padding:8px;font-size:15px}.muted,details{font-size:14px;color:#506778}details{margin:15px 0}summary{cursor:pointer;font-weight:600}.step{border-left:3px solid #e6a14e;padding:4px 12px;margin:14px 0}.math{font:21px Georgia,serif;color:#086c62;margin-top:5px}.root{border-top:1px solid;display:inline-block;line-height:1.05}.actions{margin:10px 0}.actions>*{font-size:14px}.result{padding:10px 0 20px}.result b{font-size:32px}.load{display:inline-block}
+@media(max-width:680px){main{padding:10px}header,section{padding:16px}header svg{width:130px;right:-33px;top:0}header small{font-size:10px}nav{gap:5px;margin:10px 0}nav button{padding:9px 4px;font-size:14px}.nums{grid-template-columns:repeat(5,1fr);gap:7px}.nums button{padding:6px}.row{font-size:14px}article{display:flex;flex-direction:column;align-items:stretch;gap:9px;margin:15px 0}article>div{display:contents}figure{order:2;padding:3px}figure svg{height:148px}h2{font-size:17px;margin:0;order:1}#work{order:3}footer button{padding:9px;font-size:14px}footer{gap:4px}form input{flex:1;width:90px}form button{padding:10px}#msg{min-height:0;margin:4px 0}footer .link{font-size:13px}.math{font-size:18px}}
+.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:20px 0}.pairs article{margin:0;display:flex;flex-direction:column;align-items:stretch;gap:12px;padding:0 12px}.pairs article+article{border-left:1px solid #dfe7ea;padding-left:24px}.pairs h2{margin:0;font-size:18px;flex:1}.pairs figure svg{height:170px}.pairs .work{min-height:90px;display:block;order:3}.feedback{color:#067569;font-weight:600}.pairs.lesson{display:block}.lesson article{display:grid;grid-template-columns:1fr 32%}.lesson figure{grid-column:2;grid-row:1/4}.lesson .work{grid-column:1}.lesson figure svg{height:225px}.pairs .link{padding-left:0}main{padding-top:16px}header{padding:16px 26px}header svg{top:-39px}section{padding:20px}nav{margin:12px 0}
+@media(max-width:740px){.pairs,.pairs.lesson{display:block}.pairs article,.lesson article{display:flex;padding:0;gap:8px}.pairs article+article{border:none;border-top:1px solid #ccd9dd;margin-top:12px;padding:16px 0 0}.pairs h2{font-size:16px}.pairs figure svg{height:125px}.pairs .work{min-height:0}section{padding:12px}header{padding:12px}header svg{top:0}footer{gap:2px}footer button,footer .link{font-size:12px;padding:9px 5px}}
+</style>
+<main><header><small>ОГЭ &nbsp; / &nbsp; ЗАДАНИЕ 16</small><h1>Окружности</h1><svg viewBox="0 0 260 200" fill="none" stroke="#77cabe" stroke-width="1.5" aria-hidden="true"><circle cx="130" cy="93" r="82"/><circle cx="130" cy="93" r="41"/><path d="M130 11L59 134H201Z M130 93L201 134" stroke="#f8c175"/><path d="M130 11V175M48 93H212" stroke-dasharray="4 5"/><g fill="#f8c175" stroke="none"><circle cx="130" cy="93" r="4"/><circle cx="201" cy="134" r="5"/><circle cx="59" cy="134" r="5"/></g></svg></header>
+<nav id="tabs"></nav><section id="panel"></section>
+<div class="row"><span id="save" role="status" class="muted"></span><details><summary>Сохранение и перенос</summary><p>Продолжай в том же браузере, открывая тот же файл. В приватном режиме, после очистки данных или при смене устройства записи могут пропасть. Скачай копию прогресса и загрузи её здесь, чтобы продолжить.</p><div class="actions"><button id="backup">Скачать прогресс</button><button onclick="el('file').click()">Загрузить прогресс</button><input hidden type="file" id="file" accept=".json"></div></details></div>
+<div class="muted">По материалам А. А. Васильевой «Окружность»</div></main>
+<dialog id="dialog"><h2 id="question"></h2><p id="desc"></p><div class="actions"><button onclick="el('dialog').close()">Отмена</button><button id="agree" class="primary"></button></div></dialog>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), key='oge16.circles.pairs.v2',answers=[[8,6400,56,4,36,100,7,66,28,27],[10.5,1024,32,16,12,84,3,78,12,33]];
+const tasks=[
+'Сторона квадрата равна @. Найдите радиус окружности, вписанной в этот квадрат.',
+'Найдите площадь квадрата, описанного около окружности радиуса @.',
+'Радиус вписанной в квадрат окружности равен @√2. Найдите диагональ этого квадрата.',
+'Сторона квадрата равна @√2. Найдите радиус окружности, описанной около этого квадрата.',
+'Радиус окружности, описанной около квадрата, равен @√2. Найдите длину стороны этого квадрата.',
+'Периметр треугольника равен @, одна из сторон равна #, а радиус вписанной в него окружности равен 4. Найдите площадь этого треугольника.',
+'Сторона равностороннего треугольника равна @√3. Найдите радиус окружности, вписанной в этот треугольник.',
+'Радиус окружности, вписанной в равносторонний треугольник, равен @√3. Найдите длину стороны этого треугольника.',
+'Сторона равностороннего треугольника равна @√3. Найдите радиус окружности, описанной около этого треугольника.',
+'Радиус окружности, описанной около равностороннего треугольника, равен @√3. Найдите длину стороны этого треугольника.'];
+const data=[[16,40,14,4,18,50,14,11,28,9],[21,16,8,16,6,42,6,13,12,11]];
+const lessons=[
+['Вписанная окружность касается всех сторон квадрата. Диаметр между двумя противоположными точками касания равен стороне.|2r = a','Раздели сторону пополам, чтобы получить радиус.|r = 16 : 2 = 8'],
+['Квадрат описан около окружности. Его сторона равна двум радиусам.|a = 2r = 2 · 40 = 80','Площадь квадрата равна квадрату стороны.|S = 80² = 6400'],
+['Сначала найди сторону. Она равна диаметру вписанной окружности.|a = 2 · 14√2 = 28√2','Диагональ делит квадрат на два прямоугольных треугольника. По теореме Пифагора d² = a² + a².|d = a√2','Подставь сторону и учти, что √2 · √2 = 2.|d = 28√2 · √2 = 56'],
+['Окружность проходит через вершины квадрата. Его диагональ проходит через центр и равна диаметру.|2R = d','По теореме Пифагора диагональ равна стороне, умноженной на √2.|d = 4√2 · √2 = 8','Радиус вдвое меньше диаметра.|R = 8 : 2 = 4'],
+['Диагональ квадрата равна диаметру описанной окружности.|d = 2 · 18√2 = 36√2','По теореме Пифагора d = a√2. Чтобы найти сторону, раздели диагональ на √2.|a = 36√2 : √2 = 36'],
+['Соедини центр вписанной окружности с тремя вершинами. У всех трёх полученных треугольников высота к стороне исходного треугольника равна радиусу. Сложи их площади.|S = (a + b + c) · r : 2','Сумма сторон уже известна. Длина стороны 20 отдельно не понадобится. Найди полупериметр.|p = 50 : 2 = 25','Умножь полупериметр на радиус.|S = p · r = 25 · 4 = 100'],
+['Высота равностороннего треугольника делит основание пополам. По теореме Пифагора h = a√3 : 2.|h = 14√3 · √3 : 2 = 21','Центр делит высоту в отношении 2 к 1 от вершины. Радиус вписанной окружности — короткая часть у основания.|r = h : 3 = 21 : 3 = 7'],
+['Радиус вписанной окружности равен трети высоты равностороннего треугольника.|h = 3r = 33√3','Из формулы высоты h = a√3 : 2 вырази сторону.|a = 2h : √3','Подставь высоту. Одинаковые множители √3 сокращаются.|a = 2 · 33√3 : √3 = 66'],
+['Найди высоту равностороннего треугольника по формуле h = a√3 : 2.|h = 28√3 · √3 : 2 = 42','Центр делит высоту в отношении 2 к 1 от вершины. Радиус описанной окружности идёт от центра к вершине и равен двум третям высоты.|R = 42 : 3 · 2 = 28'],
+['В равностороннем треугольнике радиус описанной окружности равен двум третям высоты. Поэтому высота в полтора раза больше радиуса.|h = 3R : 2','Из формулы h = a√3 : 2 получаем a = 2h : √3. Замени удвоенную высоту на 3R.|a = 3R : √3','Подставь радиус и сократи √3.|a = 3 · 9√3 : √3 = 27']];
+function diagram(i,help){
+let sq=i<5,inside=i<3||i>=5&&i<=7,r=sq?(inside?70:96.1665):i===5?49.8:inside?51:100,a=inside?70:68,y=i===5?113.2:inside&&!sq?129:104;
+let shape=sq?'<rect x="'+(120-a)+'" y="'+(104-a)+'" width="'+2*a+'" height="'+2*a+'"/>':i===5?'<path d="M9.3 163 L134.3 22 L196.3 163 Z"/>':inside?'<path d="M120 27L31.67 180H208.33Z"/>':'<path d="M120 4L33.4 154H206.6Z"/>';
+let aux=sq?(inside?'M50 104H190':'M52 172L188 36'):i===5?'M9.3 163L120 113.2L134.3 22M120 113.2L196.3 163':'M120 '+(inside?27:4)+'V'+(inside?180:154);
+return '<figure><svg viewBox="0 0 240 210" role="img" aria-label="'+(inside?'Вписанная':'Описанная')+' окружность и '+(sq?'квадрат':'треугольник')+'" fill="none" stroke-width="2.5" stroke-linejoin="round"><circle cx="120" cy="'+y+'" r="'+r+'" stroke="#008779" fill="#42c7b51a"/><g stroke="#183a50">'+shape+'</g>'+(i===2?'<path d="M50 174L190 34" stroke="#183a50"/>':'')+(help?'<path d="'+aux+'" stroke="#d57817" stroke-dasharray="6 3"/><path d="M120 '+y+' L'+(sq?(inside?'190 104':'188 36'):inside?'120 '+(i===5?163:180):'120 4')+'" stroke="#d57817" stroke-width="4"/><text x="130" y="'+(sq?126:inside?151:61)+'" fill="#934809" font-size="18">'+(inside?'r':'R')+'</text>':'')+'<circle cx="120" cy="'+y+'" r="4" fill="#183a50"/></svg></figure>'}
+const blank=()=>({i:0,end:false,q:tasks.map(()=>({s:'',ok:false,wrong:false,n:0}))});
+let state={version:1,m:0,v:[blank(),blank()],lesson:0,steps:Array(10).fill(1)};
+function valid(o){const idx=x=>Number.isInteger(x)&&x>=0&&x<10;return o?.version===1&&[0,1,2].includes(o.m)&&idx(o.lesson)&&Array.isArray(o.steps)&&o.steps.length===10&&o.steps.every((x,j)=>Number.isInteger(x)&&x>=1&&x<=lessons[j].length)&&Array.isArray(o.v)&&o.v.length===2&&o.v.every((b,v)=>idx(b.i)&&typeof b.end==='boolean'&&Array.isArray(b.q)&&b.q.length===10&&b.q.every((q,i)=>typeof q.s==='string'&&q.s.length<=30&&typeof q.ok==='boolean'&&typeof q.wrong==='boolean'&&Number.isSafeInteger(q.n)&&q.n>=0&&(!q.ok||parse(q.s)===answers[v][i])))}
+function parse(s){s=s.trim().replace(',','.');return /^\d+(\.\d+)?$/.test(s)?Number(s):NaN}
+function load(o){if(!o.pairs){if(o.m!==2)o.lesson=o.v[o.m].i;o.m=o.m===2?2:0;o.pairs=true}return o}
+state.pairs=true
+try{let o=JSON.parse(localStorage.getItem(key)||localStorage.getItem('oge16.circles.2026.v1'));if(valid(o))state=load(o)}catch{}
+function save(){try{localStorage.setItem(key,JSON.stringify(state));el('save').textContent='✓ Прогресс сохранён в этом браузере'}catch{el('save').textContent='Автосохранение недоступно. Скачай прогресс перед выходом.'}}
+function ask(q,d,label,fn){el('question').textContent=q;el('desc').textContent=d;el('agree').textContent=label;el('agree').onclick=()=>{el('dialog').close();fn();render()};el('dialog').showModal()}
+function math(s){return s.replace(/√([23])/g,'√<span class="root">$1</span>')}
+function btn(label,action,cl='',off=false){return '<button class="'+cl+'" onclick="'+action+'" '+(off?'disabled':'')+'>'+label+'</button>'}
+function go(i){state.lesson=i;state.m=0;render()}
+function mode(m){state.m=m;render()}
+function pairClass(i){let a=state.v.map(b=>b.q[i]);return a.every(q=>q.ok)?'done':a.some(q=>q.s||q.ok)?'draft':''}
+function render(){
+save()
+let i=state.lesson,h=state.m===2,end=state.v.every(b=>b.end),all=tasks.flatMap((_,j)=>state.v.map(b=>b.q[j])),count=all.filter(q=>q.ok).length
+el('tabs').innerHTML=btn('Задачи по парам','mode(0)',h?'':'active')+btn('Разбор задач А','mode(2)',h?'active':'')
+let head='<div class="row"><strong>Пара '+(i+1)+' из 10</strong><span>Решено верно <b>'+count+' из 20</b></span></div>'
+let nums='<div class="nums">'+tasks.map((_,j)=>'<button aria-current="'+(j===i)+'" aria-label="Пара '+(j+1)+', решено '+state.v.filter(b=>b.q[j].ok).length+' из 2" class="'+pairClass(j)+'" onclick="selectPair('+j+')">'+(j+1)+'</button>').join('')+'</div>'
+let missed=all.map((q,j)=>q.ok?'':(Math.floor(j/2)+1)+(j%2?'Б':'А')).filter(Boolean)
+let result=end?'<div class="result"><b>Работа завершена</b><br>С первой попытки решено '+all.filter(x=>x.ok&&x.n===1).length+' из 20. '+(missed.length?'Повтори задачи '+missed.join(', ')+'.':'Все ответы верны!')+'</div>':''
+let cards=state.v.map((b,v)=>{
+if(h&&v)return ''
+let q=b.q[i],id=(i+1)+(v?'Б':'А'),task=math(tasks[i].replace('@',data[v][i]).replace('#',v?15:20))
+let work=''
+if(h){
+let k=state.steps[i]
+work=lessons[i].slice(0,k).map((s,j)=>{let [a,f]=s.split('|');return '<div class="step"><b>Шаг '+(j+1)+'. </b>'+math(a)+'<div class="math">'+math(f)+'</div></div>'}).join('')+(k<lessons[i].length?btn('Следующий шаг →','state.steps['+i+']++;render()','primary'):'<strong>Ответ: '+answers[0][i]+'</strong>')+btn('К паре '+(i+1),'mode(0)','link')
+}else if(end||q.ok){
+work='<div class="feedback '+(q.ok?'':'bad')+'">'+(q.ok?'✓ Верно! '+String(answers[v][i]).replace('.',','):q.wrong?'Ответ неверный':'Нет проверенного ответа')+'</div>'
+}else{
+work='<form id="form'+v+'"><input id="answer'+v+'" aria-label="Ответ '+id+'" placeholder="Ответ" inputmode="decimal" maxlength="30" autocomplete="off"><button class="primary">Проверить</button></form><div class="feedback bad" id="msg'+v+'" role="status">'+(q.wrong?'Пока неверно. Попробуй ещё раз.':'')+'</div>'
+}
+if(!v&&!h)work+=btn('Разобрать по шагам','mode(2)','link')
+return '<article><div class="tag">№ '+id+' &nbsp; / &nbsp; '+(h?'РАЗБОР':v?'САМОСТОЯТЕЛЬНО':'С ПОДСКАЗКОЙ')+'</div><h2>'+task+'</h2>'+diagram(i,h)+'<div class="work">'+work+'</div></article>'
+}).join('')
+let middle=h?btn('К задачам','mode(0)','link'):end?btn('Начать заново','restart()','link'):btn('Завершить работу','finish()',count===20?'primary':'link')
+let next=i<9?btn('Далее →','selectPair('+(i+1)+')'):!end&&count<20?btn('К пропускам','go('+tasks.findIndex((_,j)=>pairClass(j)!=='done')+')'):''
+el('panel').innerHTML=head+result+nums+'<div class="pairs '+(h?'lesson':'')+'">'+cards+'</div><footer>'+btn('← Назад','selectPair('+(i-1)+')','',!i)+middle+next+'</footer>'
+if(!h&&!end)state.v.forEach((b,v)=>{
+let q=b.q[i];if(q.ok)return
+let a=el('answer'+v);a.value=q.s
+a.oninput=()=>{q.s=a.value;q.wrong=false;el('msg'+v).textContent='';document.querySelector('[aria-current=true]').className=pairClass(i);save()}
+el('form'+v).onsubmit=e=>{e.preventDefault();let n=parse(a.value);if(!Number.isFinite(n)){el('msg'+v).textContent='Введи число, например 7 или 2,5.';return}
+q.s=a.value;q.n++;q.ok=n===answers[v][i];q.wrong=!q.ok;render()
+if(q.wrong){el('answer'+v).focus();el('answer'+v).select()}else if(!v&&!state.v[1].q[i].ok)el('answer1').focus()}
+})
+}
+function selectPair(i){state.lesson=i;render()}
+function finish(){let n=state.v.flatMap(b=>b.q).filter(q=>!q.ok).length;ask('Завершить работу?',(n?'Без верного ответа осталось задач: '+n+'. ':'Все 20 задач решены. ')+'После завершения ответы нельзя изменить. Чтобы продолжить позже, нажми «Отмена» и закрой страницу.','Завершить',()=>state.v.forEach(b=>b.end=true))}
+function restart(){ask('Начать заново?','Результаты всех 10 пар будут удалены.','Начать заново',()=>{state.v=[blank(),blank()];state.steps.fill(1);state.lesson=state.m=0})}
+el('backup').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(state)],{type:'application/json'}));a.download='Окружности_пары_прогресс.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+el('file').onchange=async e=>{let f=e.target.files[0];e.target.value='';if(!f)return;try{if(f.size>100000)throw Error();let o=JSON.parse(await f.text());if(!valid(o))throw Error();ask('Загрузить прогресс?', 'Записи всех пар будут заменены данными из файла.','Загрузить',()=>state=load(o))}catch{alert('Выбери файл прогресса JSON, скачанный из этого тренажёра.')}};
+render();
+</script></html>
